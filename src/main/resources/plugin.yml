@@ -1,0 +1,12 @@
+name: Magic
+version: 1.0.0
+main: com.magic.Magic
+api-version: '1.21'
+description: 魔法插件 - 持杖施法，7 种仪式阵法
+authors: [Magic]
+
+commands:
+  magic:
+    description: Magic 指令
+    usage: /magic <wand|list|give>
+    aliases: [mgc]
