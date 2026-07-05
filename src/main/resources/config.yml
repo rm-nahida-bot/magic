@@ -1,0 +1,49 @@
+# Magic 插件配置
+
+# 魔法持续时间（秒）
+bind-duration-seconds: 60
+resurrect-duration-seconds: 600
+
+# 施法动画时长（tick）
+animation-duration-ticks: 20
+
+# 魔法显示名（中文 + 符号）
+spell-display-names:
+  heal: "❀ 治愈"
+  weather: "☀ 天象"
+  time: "⌛ 时流"
+  give: "✦ 赐予"
+  summon: "☆ 召唤"
+  kill: "☠ 灭杀"
+  bind: "⛓ 禁锢"
+  resurrect: "✧ 不灭"
+
+# 魔法颜色代码（用于粒子 + 标题）
+spell-colors:
+  heal: "&a"
+  weather: "&b"
+  time: "&5"
+  give: "&f"
+  summon: "&d"
+  kill: "&4"
+  bind: "&8"
+  resurrect: "&6"
+
+# 启用开关
+spells:
+  heal: true
+  weather: true
+  time: true
+  give: true
+  summon: true
+  kill: true
+  bind: true
+  resurrect: true
+
+# 是否需要 OP 权限才能施法
+require-op:
+  give: true
+  summon: true
+  kill: true
+  bind: true
+  resurrect: false
