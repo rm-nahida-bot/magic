@@ -1,0 +1,30 @@
+name: Magic3
+version: 3.0.0
+main: io.nahida.magic.MagicPlugin
+api-version: '1.21'
+description: Magic plugin 3.0 - inspired by CooStack/UsefulMagic (GPL-3.0)
+author: Renatus
+license: MIT
+
+commands:
+  magic:
+    description: Magic plugin main command
+    usage: /magic <reload|list|info>
+    aliases: [m, mg]
+    permission: magic.use
+  wand:
+    description: Give magic wand
+    usage: /wand <player> <type>
+    permission: magic.admin
+  spell:
+    description: List known spells
+    usage: /spell <list|learn|info>
+    permission: magic.use
+
+permissions:
+  magic.use:
+    description: Allow basic magic usage
+    default: true
+  magic.admin:
+    description: Allow admin commands
+    default: op
